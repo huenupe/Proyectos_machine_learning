@@ -1,0 +1,31 @@
+# Credenciales y entorno local
+.env
+.env.local
+.env.*.local
+
+# Python y Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Notebooks auxiliares y borradores no productivos
+prediccio.ipynb
+notebook_para_auditoria.ipynb
+*_RESPALDO.ipynb
+*_backup.ipynb
+
+# Archivos temporales y salidas de auditoría
+imagenes_riesgo/
+*.tmp
+*.bak
+*.log
+
+# Sistema operativo e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
